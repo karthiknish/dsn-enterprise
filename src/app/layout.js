@@ -83,7 +83,9 @@ const websiteSchema = buildWebSiteSchema();
 
 export default function RootLayout({ children }) {
 	return (
-		<html lang="en">
+		// The admin theme bootstrap sets data-admin-theme on <html> before
+		// hydration; this silences that one attribute mismatch (one level deep).
+		<html lang="en" suppressHydrationWarning>
 			<head>
 				{/* dangerouslySetInnerHTML via jsonLdProps: React escapes text
 				    children, which would put &amp; inside the JSON payload. */}

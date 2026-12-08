@@ -139,6 +139,11 @@ const products = [
 	},
 ];
 
+// Linked individually rather than named in prose: the product page is crawled
+// far more often than /threads, and the 6 Dec 2026 URL Inspection run found
+// /threads/metric/m20 discovered but never crawled.
+const METRIC_SIZE_LINKS = ["M6", "M8", "M10", "M12", "M16", "M20"];
+
 const threadForms = [
 	{ name: "Metric (ISO)", description: "M1 to M100, coarse and fine pitch" },
 	{ name: "Unified (UNC/UNF)", description: "American standard threads" },
@@ -231,8 +236,20 @@ export default function ThreadGaugesPage() {
 								>
 									thread reference charts
 								</Link>
-								. Per-size pages for M6 through M20 give the coarse and fine
-								series for that size.
+								. Per-size pages give the coarse and fine series for{" "}
+								{METRIC_SIZE_LINKS.map((size, i) => (
+									<span key={size}>
+										{i > 0 &&
+											(i === METRIC_SIZE_LINKS.length - 1 ? " and " : ", ")}
+										<Link
+											href={`/threads/metric/${size.toLowerCase()}`}
+											className="font-semibold text-primary underline decoration-secondary decoration-2 underline-offset-2"
+										>
+											{size}
+										</Link>
+									</span>
+								))}
+								.
 							</p>
 						</div>
 					</div>

@@ -41,7 +41,14 @@ export default function AdminSidebar({
 							alt="DSN Enterprises"
 							width={48}
 							height={48}
-							className="w-12 h-12 object-contain shrink-0"
+							className="dark:hidden w-12 h-12 object-contain shrink-0"
+						/>
+						<Image
+							src="/images/logo-dark.png"
+							alt="DSN Enterprises"
+							width={48}
+							height={48}
+							className="hidden dark:block w-12 h-12 object-contain shrink-0"
 						/>
 					</Link>
 				) : (
@@ -54,7 +61,14 @@ export default function AdminSidebar({
 							alt="DSN Enterprises"
 							width={36}
 							height={36}
-							className="w-9 h-9 object-contain"
+							className="dark:hidden w-9 h-9 object-contain"
+						/>
+						<Image
+							src="/images/logo-dark.png"
+							alt="DSN Enterprises"
+							width={36}
+							height={36}
+							className="hidden dark:block w-9 h-9 object-contain"
 						/>
 					</Link>
 				)}

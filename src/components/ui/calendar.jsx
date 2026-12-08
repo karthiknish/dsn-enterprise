@@ -17,10 +17,10 @@ function Calendar({ className, classNames, showOutsideDays = true, ...props }) {
 					caption_dropdowns: "flex gap-1",
 					nav: "space-x-1 flex items-center",
 					button_previous: cn(
-						"h-7 w-7 bg-white border border-gray-300 p-0 inline-flex items-center justify-center rounded text-sm transition-colors text-gray-700 hover:bg-gray-100 shadow-sm",
+						"h-7 w-7 bg-card border border-gray-300 p-0 inline-flex items-center justify-center rounded text-sm transition-colors text-gray-700 hover:bg-gray-100 shadow-sm",
 					),
 					button_next: cn(
-						"h-7 w-7 bg-white border border-gray-300 p-0 inline-flex items-center justify-center rounded text-sm transition-colors text-gray-700 hover:bg-gray-100 shadow-sm",
+						"h-7 w-7 bg-card border border-gray-300 p-0 inline-flex items-center justify-center rounded text-sm transition-colors text-gray-700 hover:bg-gray-100 shadow-sm",
 					),
 					month_grid: "w-full border-collapse",
 					weeks: "w-full",
@@ -31,7 +31,8 @@ function Calendar({ className, classNames, showOutsideDays = true, ...props }) {
 						"h-10 w-10 p-0 font-normal text-gray-900 hover:bg-accent-50 rounded-full transition-colors cursor-pointer flex items-center justify-center",
 					),
 					selected: "bg-accent text-white hover:bg-accent-700",
-					today: "bg-accent-50 text-accent-700 font-medium",
+					today:
+						"bg-accent-50 text-accent-700 dark:text-accent-400 font-medium",
 					outside: "text-gray-300 opacity-50",
 					// Passed straight to react-day-picker as its classNames hook,
 					// not a Tailwind class.
@@ -41,7 +42,7 @@ function Calendar({ className, classNames, showOutsideDays = true, ...props }) {
 					range_middle: "bg-gray-100",
 					hidden: "invisible",
 					dropdown:
-						"bg-white border border-gray-300 rounded px-2 py-1 text-sm text-gray-700 focus:outline-none focus:ring-2 focus:ring-accent",
+						"bg-card border border-gray-300 rounded px-2 py-1 text-sm text-gray-700 focus:outline-none focus:ring-2 focus:ring-accent",
 					dropdown_icon: "hidden",
 					dropdown_year: "w-20",
 					dropdown_month: "w-28",

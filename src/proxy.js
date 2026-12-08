@@ -33,6 +33,28 @@ function redirectTo(path, request) {
 }
 
 /**
+ * A scripted browser crawling the site from Singapore.
+ *
+ * Found 8 Dec 2026: Singapore was GA4's top country (333 users in 30 days
+ * against India's 97) with 0% engagement, 0.4s sessions, every user new, all
+ * direct, 98% at one 1280x1200 Windows screen, and an even ~13 landings on
+ * every page. Vercel request logs put it on Windows Chrome 129/130 through the
+ * sin1 edge, fetching ten pages within two seconds. Current Chrome is 159 and
+ * auto-updates, so a desktop Chrome two years stale, from Singapore, is the
+ * crawler and not a buyer. Named crawlers (PetalBot, facebookexternalhit, the
+ * prefetch proxy) carry their own user agents and are unaffected.
+ */
+const STALE_CHROME_MAX_MAJOR = 139;
+
+function isSingaporeHeadlessCrawler(request) {
+	if (request.headers.get("x-vercel-ip-country") !== "SG") return false;
+	const ua = request.headers.get("user-agent") || "";
+	if (!ua.includes("Windows NT")) return false;
+	const match = ua.match(/Chrome\/(\d+)\./);
+	return Boolean(match) && Number(match[1]) <= STALE_CHROME_MAX_MAJOR;
+}
+
+/**
  * Node.js request proxy (formerly middleware).
  *
  * Next.js 16 renamed the convention so the network boundary is obvious: this
@@ -57,6 +79,13 @@ function redirectTo(path, request) {
  */
 export function proxy(request) {
 	const { pathname } = request.nextUrl;
+
+	if (isSingaporeHeadlessCrawler(request)) {
+		return new NextResponse("Forbidden", {
+			status: 403,
+			headers: { "Cache-Control": "no-store" },
+		});
+	}
 
 	if (pathname.startsWith("/api/")) {
 		return withVary(NextResponse.next());

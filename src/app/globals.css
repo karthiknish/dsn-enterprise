@@ -44,7 +44,10 @@ html {
    because they double as button fills under text-white; text that uses them
    carries an explicit `dark:` variant instead. Neutrals keep the brand's sage
    cast rather than going to a flat blue-grey. */
-@custom-variant dark (&:where([data-admin-theme="dark"], [data-admin-theme="dark"] *));
+@custom-variant dark (&:where(
+	[data-admin-theme="dark"],
+	[data-admin-theme="dark"] *
+));
 
 html[data-admin-theme="dark"] {
 	color-scheme: dark;
@@ -111,6 +114,14 @@ html[data-admin-theme="dark"] * {
 	scrollbar-color: var(--color-gray-300) transparent;
 	/* Focus rings use ring-offset-2, whose offset colour defaults to white. */
 	--tw-ring-offset-color: var(--color-card);
+}
+
+/* Native option lists take the select's colours on some platforms (Windows
+   Chrome) instead of following color-scheme, so pin them. */
+html[data-admin-theme="dark"] option,
+html[data-admin-theme="dark"] optgroup {
+	background-color: var(--color-popover);
+	color: var(--color-gray-900);
 }
 
 /* The code block is the one prose surface that is dark in light mode; the
@@ -544,7 +555,7 @@ h6,
 }
 
 .rdp-day.rdp-outside {
-	color: var(--color-text-light);
+	color: var(--color-gray-300);
 }
 
 .rdp-day.rdp-disabled {
@@ -553,7 +564,7 @@ h6,
 
 .rdp-nav_button {
 	color: var(--color-gray-700);
-	background-color: var(--color-white);
+	background-color: var(--color-card);
 }
 
 .rdp-nav_button:hover {
@@ -568,7 +579,7 @@ h6,
 
 .rdp-dropdown {
 	color: var(--color-gray-700);
-	background-color: var(--color-white);
+	background-color: var(--color-card);
 	border: 1px solid var(--color-border);
 	border-radius: 0.375rem;
 	padding: 0.25rem 0.5rem;
