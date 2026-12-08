@@ -80,7 +80,7 @@ export default function AdminSidebarTooltip({ children, content }) {
 						role="tooltip"
 						id={tooltipId}
 						style={{ top: position.top, left: position.left }}
-						className="pointer-events-none fixed z-[60] -translate-y-1/2 rounded-md bg-gray-900 px-2 py-1 text-xs font-medium text-white shadow-lg"
+						className="pointer-events-none fixed z-[60] -translate-y-1/2 rounded-md bg-gray-900 dark:bg-gray-300 px-2 py-1 text-xs font-medium text-white shadow-lg"
 					>
 						{content}
 					</span>,

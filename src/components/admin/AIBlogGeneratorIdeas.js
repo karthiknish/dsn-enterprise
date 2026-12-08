@@ -2,7 +2,7 @@ export default function AIBlogGeneratorIdeas({ ideas, onSelect, onHide }) {
 	if (ideas.length === 0) return null;
 
 	return (
-		<div className="mb-4 bg-white rounded-lg p-4 border border-purple-200">
+		<div className="mb-4 bg-card rounded-lg p-4 border border-purple-200 dark:border-purple-800">
 			<h4 className="font-medium text-gray-900 mb-3">Suggested Blog Topics:</h4>
 			<div className="space-y-2 max-h-60 overflow-y-auto">
 				{ideas.map((idea) => (
@@ -17,7 +17,7 @@ export default function AIBlogGeneratorIdeas({ ideas, onSelect, onHide }) {
 							{idea.keywords?.map((kw) => (
 								<span
 									key={`${idea.title}-${kw}`}
-									className="text-xs bg-purple-100 text-purple-700 px-2 py-0.5 rounded"
+									className="text-xs bg-purple-100 text-purple-700 dark:text-purple-300 px-2 py-0.5 rounded"
 								>
 									{kw}
 								</span>
@@ -28,9 +28,9 @@ export default function AIBlogGeneratorIdeas({ ideas, onSelect, onHide }) {
 							<span
 								className={`px-2 py-0.5 rounded ${
 									idea.estimatedSearchVolume === "high"
-										? "bg-accent-100 text-accent-700"
+										? "bg-accent-100 text-accent-700 dark:text-accent-400"
 										: idea.estimatedSearchVolume === "medium"
-											? "bg-yellow-100 text-yellow-700"
+											? "bg-yellow-100 text-yellow-700 dark:text-yellow-400"
 											: "bg-gray-100 text-gray-700"
 								}`}
 							>

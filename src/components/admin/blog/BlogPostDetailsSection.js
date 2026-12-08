@@ -15,7 +15,7 @@ export default function BlogPostDetailsSection({
 	onGenerateExcerpt,
 }) {
 	return (
-		<div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+		<div className="bg-card rounded-xl shadow-sm border border-gray-100 p-6">
 			<div className="space-y-5">
 				<div>
 					<div className="flex items-center justify-between mb-1">
@@ -44,7 +44,7 @@ export default function BlogPostDetailsSection({
 							required
 						/>
 						{showTitleSuggestions && titleSuggestions.length > 0 && (
-							<div className="absolute z-20 w-full mt-1 bg-white border border-gray-200 rounded-lg shadow-lg max-h-60 overflow-y-auto">
+							<div className="absolute z-20 w-full mt-1 bg-card border border-gray-200 rounded-lg shadow-lg max-h-60 overflow-y-auto">
 								<div className="p-2 border-b border-gray-100 flex justify-between items-center bg-gray-50 rounded-t-lg">
 									<span className="text-xs font-medium text-gray-500">
 										Suggested Titles
@@ -76,7 +76,7 @@ export default function BlogPostDetailsSection({
 										key={title}
 										type="button"
 										onClick={() => onSelectTitle(title)}
-										className="w-full text-left px-4 py-2 text-sm text-purple-800 hover:bg-purple-50 hover:text-purple-800 transition-colors"
+										className="w-full text-left px-4 py-2 text-sm text-purple-800 dark:text-purple-300 hover:bg-purple-50 hover:text-purple-800 transition-colors"
 									>
 										{title}
 									</button>

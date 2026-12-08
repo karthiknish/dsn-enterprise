@@ -23,7 +23,7 @@ export default function BlogDeleteDialog({
 						<div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
 							<svg
 								aria-hidden="true"
-								className="w-5 h-5 text-red-600"
+								className="w-5 h-5 text-red-600 dark:text-red-400"
 								fill="none"
 								stroke="currentColor"
 								viewBox="0 0 24 24"

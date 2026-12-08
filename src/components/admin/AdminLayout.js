@@ -3,6 +3,7 @@
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/context/AuthContext";
+import useAdminTheme from "@/hooks/useAdminTheme";
 import AdminHeader from "./AdminHeader";
 import AdminSidebar from "./AdminSidebar";
 
@@ -25,6 +26,7 @@ export default function AdminLayout({ children }) {
 	const { user, logout, loading } = useAuth();
 	const { push } = useRouter();
 	const pathname = usePathname();
+	const { theme, toggleTheme } = useAdminTheme();
 	const [sidebarOpen, setSidebarOpen] = useState(false);
 	// Starts false (matching the server-rendered markup) and is synced from
 	// localStorage after mount, so the client's first hydration pass never
@@ -122,6 +124,8 @@ export default function AdminLayout({ children }) {
 					sidebarOpen={sidebarOpen}
 					isCollapsed={isCollapsed}
 					onOpenSidebar={() => setSidebarOpen(true)}
+					theme={theme}
+					onToggleTheme={toggleTheme}
 				/>
 
 				<main

@@ -25,14 +25,14 @@ export default function AdminSidebar({
 		<aside
 			id="admin-sidebar"
 			aria-label="Admin navigation"
-			className={`fixed inset-y-0 left-0 z-50 bg-white border-r border-gray-200/80 transform transition-all duration-300 ease-in-out flex flex-col
+			className={`fixed inset-y-0 left-0 z-50 bg-card border-r border-gray-200/80 transform transition-all duration-300 ease-in-out flex flex-col
           ${sidebarOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}
           ${collapsed ? "lg:w-20" : "lg:w-64"}
           w-64
         `}
 		>
 			<div
-				className={`flex items-center h-16 bg-white border-b border-gray-200/80 transition-all duration-300 ${collapsed ? "justify-center px-0" : "justify-between px-6"}`}
+				className={`flex items-center h-16 bg-card border-b border-gray-200/80 transition-all duration-300 ${collapsed ? "justify-center px-0" : "justify-between px-6"}`}
 			>
 				{!collapsed ? (
 					<Link href="/admin" className="flex items-center gap-3">
@@ -129,8 +129,8 @@ export default function AdminSidebar({
 							aria-current={isActive ? "page" : undefined}
 							className={`relative flex items-center p-3 rounded-lg transition-all duration-200 group whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 ${
 								isActive
-									? "bg-accent-50 text-accent-700"
-									: "text-gray-600 hover:bg-gray-50 hover:text-accent-700"
+									? "bg-accent-50 text-accent-700 dark:text-accent-400"
+									: "text-gray-600 hover:bg-gray-50 hover:text-accent-700 dark:hover:text-accent-400"
 							} ${collapsed ? "justify-center" : ""}`}
 							onClick={onCloseMobile}
 						>
@@ -168,12 +168,12 @@ export default function AdminSidebar({
 			</nav>
 
 			<div
-				className={`p-3 border-t border-gray-200/80 bg-white transition-all duration-300 ${collapsed ? "items-center" : ""}`}
+				className={`p-3 border-t border-gray-200/80 bg-card transition-all duration-300 ${collapsed ? "items-center" : ""}`}
 			>
 				{!collapsed ? (
 					<div className="rounded-xl border border-gray-200/80 bg-gray-50/60 p-3">
 						<div className="flex items-center gap-3 mb-3 px-0.5">
-							<div className="w-8 h-8 rounded-full bg-accent-100 flex items-center justify-center text-sm font-medium text-accent-700 shrink-0">
+							<div className="w-8 h-8 rounded-full bg-accent-100 flex items-center justify-center text-sm font-medium text-accent-700 dark:text-accent-400 shrink-0">
 								{user?.email?.[0].toUpperCase()}
 							</div>
 							<div className="flex-1 min-w-0">
@@ -187,7 +187,7 @@ export default function AdminSidebar({
 						<button
 							type="button"
 							onClick={onLogout}
-							className="flex items-center justify-center w-full px-4 py-2 text-sm font-medium text-gray-700 bg-white rounded-lg hover:bg-white hover:text-red-700 transition-colors border border-gray-200/80 hover:border-red-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2"
+							className="flex items-center justify-center w-full px-4 py-2 text-sm font-medium text-gray-700 bg-card rounded-lg hover:bg-card hover:text-red-700 dark:hover:text-red-400 transition-colors border border-gray-200/80 hover:border-red-300 dark:hover:border-red-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2"
 						>
 							<LogoutIcon className="w-4 h-4 mr-2" />
 							Sign Out
@@ -196,7 +196,7 @@ export default function AdminSidebar({
 				) : (
 					<div className="flex flex-col items-center gap-4">
 						<AdminSidebarTooltip content={user?.email || "User"}>
-							<div className="w-8 h-8 rounded-full bg-accent-100 flex items-center justify-center text-sm font-medium text-accent-700 cursor-pointer">
+							<div className="w-8 h-8 rounded-full bg-accent-100 flex items-center justify-center text-sm font-medium text-accent-700 dark:text-accent-400 cursor-pointer">
 								{user?.email?.[0].toUpperCase()}
 							</div>
 						</AdminSidebarTooltip>
@@ -204,7 +204,7 @@ export default function AdminSidebar({
 							<button
 								type="button"
 								onClick={onLogout}
-								className="p-2 text-gray-600 hover:text-red-700 hover:bg-white rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2"
+								className="p-2 text-gray-600 hover:text-red-700 dark:hover:text-red-400 hover:bg-card rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2"
 								aria-label="Sign out"
 							>
 								<LogoutIcon className="w-5 h-5" />

@@ -9,7 +9,7 @@ export default function BlogPostsTable({
 	onDelete,
 }) {
 	return (
-		<div className="bg-white rounded-2xl border border-gray-200/80 overflow-hidden">
+		<div className="bg-card rounded-2xl border border-gray-200/80 overflow-hidden">
 			<div className="overflow-x-auto">
 				<table className="min-w-full">
 					<thead className="bg-gray-50 border-b border-gray-200">

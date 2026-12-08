@@ -90,7 +90,7 @@ export default function ImageDialog({ isOpen, onClose, onConfirm }) {
 
 	return (
 		<div className="fixed inset-0 z-99999 flex items-center justify-center bg-gray-950/50">
-			<div className="bg-white rounded-xl shadow-xl p-6 w-full max-w-md mx-4 animate-fadeIn">
+			<div className="bg-card rounded-xl shadow-xl p-6 w-full max-w-md mx-4 animate-fadeIn">
 				<div className="flex items-center justify-between mb-4">
 					<h3 className="text-lg font-semibold text-gray-900">Insert Image</h3>
 					<button
@@ -151,7 +151,7 @@ export default function ImageDialog({ isOpen, onClose, onConfirm }) {
 							<button
 								type="button"
 								onClick={clearFile}
-								className="text-red-500 hover:text-red-700 text-sm font-medium"
+								className="text-red-500 hover:text-red-700 dark:hover:text-red-400 text-sm font-medium"
 							>
 								Remove image
 							</button>

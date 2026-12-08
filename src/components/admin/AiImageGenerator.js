@@ -174,7 +174,7 @@ export default function AiImageGenerator({
 			</p>
 
 			{disabled && (
-				<p className="text-xs text-yellow-600">
+				<p className="text-xs text-yellow-600 dark:text-yellow-400">
 					Add a title (and ideally some content) first — the image is generated
 					from the article itself.
 				</p>

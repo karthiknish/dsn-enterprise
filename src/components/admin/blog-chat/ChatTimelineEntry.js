@@ -62,7 +62,7 @@ function ToolEntry({ entry }) {
 			)}
 
 			{entry.status === "error" && (
-				<p className="text-xs text-red-600 mt-1">{entry.error}</p>
+				<p className="text-xs text-red-600 dark:text-red-400 mt-1">{entry.error}</p>
 			)}
 		</div>
 	);
@@ -101,7 +101,7 @@ export default function ChatTimelineEntry({ entry }) {
 
 	if (entry.kind === "revision") {
 		return (
-			<div className="text-xs text-yellow-700 bg-yellow-50 border border-yellow-100 rounded-lg px-3 py-2">
+			<div className="text-xs text-yellow-700 dark:text-yellow-400 bg-yellow-50 border border-yellow-100 rounded-lg px-3 py-2">
 				Slop check failed — revision pass {entry.attempt}
 				{entry.issues?.length ? `: ${entry.issues.join(", ")}` : ""}
 			</div>
@@ -110,7 +110,7 @@ export default function ChatTimelineEntry({ entry }) {
 
 	if (entry.kind === "draft") {
 		return (
-			<div className="text-xs text-success-800 bg-success-50 border border-success-200 rounded-lg px-3 py-2">
+			<div className="text-xs text-success-800 dark:text-success-400 bg-success-50 border border-success-200 rounded-lg px-3 py-2">
 				Draft saved · {entry.wordCount} words · quality {entry.score}/100
 			</div>
 		);

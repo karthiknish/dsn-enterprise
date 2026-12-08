@@ -99,7 +99,7 @@ export default function AnalyticsDashboard({ initialPeriod = "30d" }) {
 			)}
 
 			{error && (
-				<div className="rounded-2xl border border-red-200 bg-red-50 p-6 text-red-800">
+				<div className="rounded-2xl border border-red-200 bg-red-50 p-6 text-red-800 dark:text-red-400">
 					<h2 className="mb-2 text-lg font-semibold">Analytics Error</h2>
 					<p className="mb-4">{error}</p>
 					<button
@@ -120,7 +120,7 @@ export default function AnalyticsDashboard({ initialPeriod = "30d" }) {
 						{/* GA4 returning no rows is not the same as a quiet site. Saying so
 						    prevents a disconnected property from reading as real zeros. */}
 						{noData && (
-							<div className="rounded-2xl border border-yellow-100 bg-yellow-50 p-4 text-yellow-800">
+							<div className="rounded-2xl border border-yellow-100 bg-yellow-50 p-4 text-yellow-800 dark:text-yellow-400">
 								<p className="mb-1 font-semibold">
 									No analytics data for this period
 								</p>

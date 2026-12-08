@@ -59,11 +59,11 @@ export default function AdminLoginPage() {
 					</p>
 				</div>
 
-				<div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-6 sm:p-8">
+				<div className="bg-card rounded-2xl border border-gray-200/80 shadow-sm p-6 sm:p-8">
 					<form className="space-y-5" onSubmit={handleSubmit}>
 						{authError && !error && (
 							<div
-								className="bg-red-50 border border-red-200 text-red-600 px-4 py-3 rounded-lg text-sm"
+								className="bg-red-50 border border-red-200 text-red-600 dark:text-red-400 px-4 py-3 rounded-lg text-sm"
 								role="alert"
 							>
 								Your session could not be verified. Please sign in again.
@@ -71,7 +71,7 @@ export default function AdminLoginPage() {
 						)}
 						{error && (
 							<div
-								className="bg-red-50 border border-red-200 text-red-600 px-4 py-3 rounded-lg text-sm"
+								className="bg-red-50 border border-red-200 text-red-600 dark:text-red-400 px-4 py-3 rounded-lg text-sm"
 								role="alert"
 							>
 								{error}
@@ -158,7 +158,7 @@ export default function AdminLoginPage() {
 				<p className="mt-6 text-center text-sm text-gray-500">
 					<Link
 						href="/"
-						className="font-medium text-primary hover:text-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded"
+						className="font-medium text-primary dark:text-secondary hover:text-primary-dark dark:hover:text-secondary-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded"
 					>
 						← Back to website
 					</Link>

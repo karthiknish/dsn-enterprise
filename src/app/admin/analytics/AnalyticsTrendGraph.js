@@ -259,7 +259,7 @@ export default function AnalyticsTrendGraph({ trends, activeSeries }) {
 
 			{hovered && (
 				<div
-					className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 rounded-lg border border-gray-200 bg-white px-3 py-2 shadow-lg"
+					className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 rounded-lg border border-gray-200 bg-card px-3 py-2 shadow-lg"
 					aria-live="polite"
 				>
 					<p className="text-3xs font-semibold text-gray-900">

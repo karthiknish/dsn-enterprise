@@ -14,7 +14,7 @@ export default function SeoAuthorityResults({ data }) {
 			{data.results.map((row) => (
 				<div
 					key={row.page}
-					className="bg-white rounded-xl border border-gray-200 p-5"
+					className="bg-card rounded-xl border border-gray-200 p-5"
 				>
 					<div className="flex items-start justify-between gap-3">
 						<div className="min-w-0">
@@ -27,10 +27,10 @@ export default function SeoAuthorityResults({ data }) {
 							<span
 								className={`shrink-0 px-2 py-0.5 rounded-full text-xs font-medium ${
 									row.spamScore <= 5
-										? "bg-success-100 text-success-800"
+										? "bg-success-100 text-success-800 dark:text-success-400"
 										: row.spamScore <= 30
-											? "bg-yellow-100 text-yellow-800"
-											: "bg-red-100 text-red-800"
+											? "bg-yellow-100 text-yellow-800 dark:text-yellow-400"
+											: "bg-red-100 text-red-800 dark:text-red-400"
 								}`}
 								title="Moz spam score — share of similar sites Google has penalised"
 							>

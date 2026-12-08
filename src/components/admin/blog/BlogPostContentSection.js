@@ -18,7 +18,7 @@ export default function BlogPostContentSection({
 	onGenerateContent,
 }) {
 	return (
-		<div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+		<div className="bg-card rounded-xl shadow-sm border border-gray-100 p-6">
 			<div className="flex items-center justify-between mb-2">
 				<span className="text-sm font-medium text-gray-700">
 					Content <span className="text-red-500">*</span>

@@ -7,7 +7,7 @@ export default function BlogPublishSidebar({
 	onCancel,
 }) {
 	return (
-		<div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 sticky top-6 z-10">
+		<div className="bg-card rounded-xl shadow-sm border border-gray-100 p-6 sticky top-6 z-10">
 			<h3 className="text-lg font-medium text-gray-900 mb-4">Publish</h3>
 			<div className="space-y-4">
 				<div>
@@ -25,7 +25,7 @@ export default function BlogPublishSidebar({
 						onChange={(e) =>
 							setFormData({ ...formData, status: e.target.value })
 						}
-						className="w-full px-4 py-2 text-gray-900 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent bg-white"
+						className="w-full px-4 py-2 text-gray-900 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent focus:border-transparent bg-card"
 					>
 						<option value="draft">Draft</option>
 						<option value="published">Published</option>

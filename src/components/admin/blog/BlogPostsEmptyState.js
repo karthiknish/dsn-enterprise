@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function BlogPostsEmptyState() {
 	return (
-		<div className="bg-white rounded-2xl border border-gray-200/80 p-12 text-center">
+		<div className="bg-card rounded-2xl border border-gray-200/80 p-12 text-center">
 			<div className="w-16 h-16 bg-accent-50 rounded-full flex items-center justify-center mx-auto mb-4">
 				<svg
 					aria-hidden="true"

@@ -3,15 +3,15 @@
 import { useState } from "react";
 
 const SEVERITY_STYLES = {
-	high: "text-red-700 bg-red-50 border-red-200",
-	medium: "text-yellow-700 bg-yellow-50 border-yellow-100",
+	high: "text-red-700 dark:text-red-400 bg-red-50 border-red-200",
+	medium: "text-yellow-700 dark:text-yellow-400 bg-yellow-50 border-yellow-100",
 	low: "text-gray-600 bg-gray-50 border-gray-200",
 };
 
 function scoreTone(score) {
-	if (score >= 85) return "text-success-700 bg-success-50 border-success-200";
-	if (score >= 65) return "text-yellow-700 bg-yellow-50 border-yellow-100";
-	return "text-red-700 bg-red-50 border-red-200";
+	if (score >= 85) return "text-success-700 dark:text-success-400 bg-success-50 border-success-200";
+	if (score >= 65) return "text-yellow-700 dark:text-yellow-400 bg-yellow-50 border-yellow-100";
+	return "text-red-700 dark:text-red-400 bg-red-50 border-red-200";
 }
 
 /**
@@ -25,7 +25,7 @@ export default function DraftReviewCard({ draft, report, applied, onApply }) {
 	if (!draft) return null;
 
 	return (
-		<div className="border border-gray-200 rounded-xl bg-white overflow-hidden">
+		<div className="border border-gray-200 rounded-xl bg-card overflow-hidden">
 			<div className="p-4 border-b border-gray-100">
 				<div className="flex items-start justify-between gap-3">
 					<div className="min-w-0">

@@ -49,12 +49,12 @@ export default function StatusPage() {
 			</div>
 
 			{loading && !result ? (
-				<div className="bg-white rounded-xl border border-gray-200 p-8 text-center">
+				<div className="bg-card rounded-xl border border-gray-200 p-8 text-center">
 					<div className="animate-spin rounded-full h-10 w-10 border-2 border-gray-200 border-t-accent mx-auto" />
 					<p className="mt-4 text-gray-600">Checking service health...</p>
 				</div>
 			) : error ? (
-				<div className="bg-red-50 border border-red-200 rounded-xl p-6 text-red-800">
+				<div className="bg-red-50 border border-red-200 rounded-xl p-6 text-red-800 dark:text-red-400">
 					<p className="font-medium">Unable to load status</p>
 					<p className="text-sm mt-1">{error}</p>
 					<button
@@ -70,8 +70,8 @@ export default function StatusPage() {
 					<div
 						className={`rounded-xl border p-4 flex items-center justify-between ${
 							result?.overall === "healthy"
-								? "bg-success-50 border-success-200 text-success-800"
-								: "bg-yellow-50 border-yellow-100 text-yellow-800"
+								? "bg-success-50 border-success-200 text-success-800 dark:text-success-400"
+								: "bg-yellow-50 border-yellow-100 text-yellow-800 dark:text-yellow-400"
 						}`}
 					>
 						<div className="flex items-center gap-3">
@@ -92,13 +92,13 @@ export default function StatusPage() {
 							type="button"
 							onClick={fetchHealth}
 							disabled={loading}
-							className="px-4 py-2 bg-white border border-gray-300 rounded-lg text-sm font-medium hover:bg-gray-50 disabled:opacity-50 transition-colors"
+							className="px-4 py-2 bg-card border border-gray-300 rounded-lg text-sm font-medium hover:bg-gray-50 disabled:opacity-50 transition-colors"
 						>
 							{loading ? "Refreshing..." : "Refresh"}
 						</button>
 					</div>
 
-					<div className="bg-white rounded-xl border border-gray-200 overflow-hidden">
+					<div className="bg-card rounded-xl border border-gray-200 overflow-hidden">
 						<table className="min-w-full">
 							<thead className="bg-gray-50 border-b border-gray-200">
 								<tr>
@@ -129,8 +129,8 @@ export default function StatusPage() {
 											<span
 												className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${
 													check.status === "healthy"
-														? "bg-success-100 text-success-800"
-														: "bg-red-100 text-red-800"
+														? "bg-success-100 text-success-800 dark:text-success-400"
+														: "bg-red-100 text-red-800 dark:text-red-400"
 												}`}
 											>
 												{check.status === "healthy" ? "Operational" : "Down"}

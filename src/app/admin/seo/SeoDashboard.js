@@ -111,8 +111,8 @@ export default function SeoDashboard() {
 						<span
 							className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border ${
 								status.balance.balanceUsd < 0.05
-									? "bg-red-50 border-red-200 text-red-700"
-									: "bg-white border-gray-200 text-gray-700"
+									? "bg-red-50 border-red-200 text-red-700 dark:text-red-400"
+									: "bg-card border-gray-200 text-gray-700"
 							}`}
 							title="Remaining treg prepaid balance"
 						>
@@ -121,7 +121,7 @@ export default function SeoDashboard() {
 						</span>
 					) : null}
 					{sessionSpend > 0 && (
-						<span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gray-200 bg-white text-gray-700">
+						<span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gray-200 bg-card text-gray-700">
 							<Sparkles className="w-4 h-4" aria-hidden />
 							{formatUsd(sessionSpend)} this session
 						</span>
@@ -130,7 +130,7 @@ export default function SeoDashboard() {
 			</div>
 
 			{notConfigured && (
-				<div className="rounded-xl border border-yellow-100 bg-yellow-50 p-4 text-yellow-800">
+				<div className="rounded-xl border border-yellow-100 bg-yellow-50 p-4 text-yellow-800 dark:text-yellow-400">
 					<p className="font-medium flex items-center gap-2">
 						<AlertTriangle className="w-4 h-4" aria-hidden />
 						treg is not configured
@@ -180,14 +180,14 @@ export default function SeoDashboard() {
 			/>
 
 			{error && (
-				<div className="rounded-xl border border-red-200 bg-red-50 p-4 text-red-800">
+				<div className="rounded-xl border border-red-200 bg-red-50 p-4 text-red-800 dark:text-red-400">
 					<p className="font-medium">Lookup failed</p>
 					<p className="text-sm mt-1">{error}</p>
 				</div>
 			)}
 
 			{loading && (
-				<div className="bg-white rounded-xl border border-gray-200 p-10 text-center">
+				<div className="bg-card rounded-xl border border-gray-200 p-10 text-center">
 					<div className="animate-spin rounded-full h-10 w-10 border-2 border-gray-200 border-t-accent mx-auto" />
 					<p className="mt-4 text-gray-600">
 						Querying live provider data — this can take a few seconds.
@@ -196,7 +196,7 @@ export default function SeoDashboard() {
 			)}
 
 			{!loading && !activeResult && !error && (
-				<div className="bg-white rounded-xl border border-dashed border-gray-300 p-10 text-center text-gray-500">
+				<div className="bg-card rounded-xl border border-dashed border-gray-300 p-10 text-center text-gray-500">
 					<Search className="w-8 h-8 mx-auto text-gray-400" aria-hidden />
 					<p className="mt-3 text-sm">
 						{SEO_TABS.find((tab) => tab.id === activeTab)?.blurb}

@@ -4,8 +4,8 @@ export default function BlogNotificationToast({ notification, onDismiss }) {
 	if (!notification) return null;
 
 	const toneClasses = {
-		error: "bg-red-50 border border-red-200 text-red-800",
-		success: "bg-success-50 border border-success-200 text-success-800",
+		error: "bg-red-50 border border-red-200 text-red-800 dark:text-red-400",
+		success: "bg-success-50 border border-success-200 text-success-800 dark:text-success-400",
 		default: "bg-gray-50 border border-gray-200 text-gray-800",
 	};
 

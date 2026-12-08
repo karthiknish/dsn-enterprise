@@ -75,7 +75,7 @@ export default function SeoQueryForm({
 	return (
 		<form
 			onSubmit={handleSubmit}
-			className="bg-white rounded-xl border border-gray-200 p-5 space-y-4"
+			className="bg-card rounded-xl border border-gray-200 p-5 space-y-4"
 		>
 			<div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
 				{task !== "authority" && (
@@ -231,7 +231,7 @@ export default function SeoQueryForm({
 				<button
 					type="submit"
 					disabled={loading || disabled}
-					className="px-5 py-2 rounded-lg bg-gray-900 text-white text-sm font-medium hover:bg-gray-800 disabled:opacity-50 disabled:cursor-not-allowed transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
+					className="px-5 py-2 rounded-lg bg-gray-900 dark:bg-gray-300 text-white text-sm font-medium hover:bg-gray-800 dark:hover:bg-gray-400 disabled:opacity-50 disabled:cursor-not-allowed transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
 				>
 					{loading ? "Running…" : "Run query"}
 				</button>

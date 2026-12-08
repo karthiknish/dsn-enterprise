@@ -22,7 +22,7 @@ export default function SeoRankResults({ data }) {
 							“{data.keyword}” · {data.domain}
 						</p>
 						<p
-							className={`mt-1 text-2xl font-bold ${found ? "text-success-800" : "text-yellow-800"}`}
+							className={`mt-1 text-2xl font-bold ${found ? "text-success-800 dark:text-success-400" : "text-yellow-800 dark:text-yellow-400"}`}
 						>
 							{found
 								? `Position #${data.position}`
@@ -33,7 +33,7 @@ export default function SeoRankResults({ data }) {
 								href={data.rankingUrl}
 								target="_blank"
 								rel="noreferrer"
-								className="mt-1 inline-flex items-center gap-1 text-sm text-success-800 underline underline-offset-2 break-all"
+								className="mt-1 inline-flex items-center gap-1 text-sm text-success-800 dark:text-success-400 underline underline-offset-2 break-all"
 							>
 								{data.rankingUrl}
 								<ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden />
@@ -64,7 +64,7 @@ export default function SeoRankResults({ data }) {
 						{data.serpFeatures.map((feature) => (
 							<span
 								key={feature}
-								className="px-2 py-0.5 text-3xs rounded-full bg-white/70 border border-gray-200 text-gray-600"
+								className="px-2 py-0.5 text-3xs rounded-full bg-card/70 border border-gray-200 text-gray-600"
 							>
 								{feature.replace(/_/g, " ")}
 							</span>
@@ -73,7 +73,7 @@ export default function SeoRankResults({ data }) {
 				)}
 			</div>
 
-			<div className="bg-white rounded-xl border border-gray-200 overflow-hidden">
+			<div className="bg-card rounded-xl border border-gray-200 overflow-hidden">
 				<div className="px-5 py-3 border-b border-gray-100">
 					<h2 className="font-semibold text-gray-900">Organic results</h2>
 				</div>

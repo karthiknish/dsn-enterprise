@@ -10,7 +10,7 @@ export default function BlogAiActionButton({
 			type="button"
 			onClick={onClick}
 			disabled={disabled || isLoading}
-			className="text-xs text-purple-600 hover:text-purple-800 flex items-center gap-1 disabled:opacity-50"
+			className="text-xs text-purple-600 dark:text-purple-300 hover:text-purple-800 flex items-center gap-1 disabled:opacity-50"
 		>
 			{isLoading ? (
 				<>

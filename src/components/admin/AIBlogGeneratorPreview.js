@@ -44,7 +44,7 @@ export default function AIBlogGeneratorPreview({
 						onClick={onGenerateMetadata}
 						disabled={isGeneratingMeta}
 						aria-label="Generate SEO metadata"
-						className="text-sm text-purple-600 hover:text-purple-800 flex items-center"
+						className="text-sm text-purple-600 dark:text-purple-300 hover:text-purple-800 flex items-center"
 					>
 						{isGeneratingMeta ? (
 							<FaSpinner className="animate-spin mr-1" />
@@ -65,7 +65,7 @@ export default function AIBlogGeneratorPreview({
 					</button>
 				</div>
 			</div>
-			<div className="bg-white border border-gray-200 rounded-lg p-4 max-h-96 overflow-y-auto">
+			<div className="bg-card border border-gray-200 rounded-lg p-4 max-h-96 overflow-y-auto">
 				<div className="prose max-w-none">
 					<pre className="whitespace-pre-wrap text-sm text-gray-700 font-sans">
 						{content}
@@ -92,7 +92,7 @@ export default function AIBlogGeneratorPreview({
 							type="button"
 							disabled={isImproving}
 							onClick={() => onImprove(preset)}
-							className="text-xs px-3 py-1.5 rounded-full border border-purple-200 text-purple-700 hover:bg-purple-50 disabled:opacity-50"
+							className="text-xs px-3 py-1.5 rounded-full border border-purple-200 dark:border-purple-800 text-purple-700 dark:text-purple-300 hover:bg-purple-50 disabled:opacity-50"
 						>
 							{preset}
 						</button>
@@ -112,7 +112,7 @@ export default function AIBlogGeneratorPreview({
 						type="button"
 						onClick={() => onImprove(improveInstruction)}
 						disabled={isImproving || !improveInstruction.trim()}
-						className="px-4 py-2 text-sm bg-purple-100 text-purple-800 rounded-lg hover:bg-purple-200 disabled:opacity-50 flex items-center"
+						className="px-4 py-2 text-sm bg-purple-100 text-purple-800 dark:text-purple-300 rounded-lg hover:bg-purple-200 disabled:opacity-50 flex items-center"
 					>
 						{isImproving ? <FaSpinner className="animate-spin" /> : "Apply"}
 					</button>

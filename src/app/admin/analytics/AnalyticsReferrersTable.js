@@ -12,7 +12,7 @@ import { getSourceLogo } from "@/lib/analytics-source-logos";
 
 export default function AnalyticsReferrersTable({ referrers = [] }) {
 	return (
-		<div className="overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-sm">
+		<div className="overflow-hidden rounded-2xl border border-gray-200/80 bg-card shadow-sm">
 			<div className="flex items-center justify-between border-b border-gray-200/80 px-6 py-4">
 				<div>
 					<h2 className="text-base font-semibold text-gray-900">

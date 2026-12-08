@@ -40,7 +40,7 @@ export default function AnalyticsToolbar({
 					type="button"
 					onClick={onRefresh}
 					disabled={loading}
-					className="inline-flex items-center gap-2 rounded-lg border border-gray-200/80 bg-white px-3 py-2 text-sm font-medium text-gray-700 shadow-sm transition-colors hover:bg-gray-50 disabled:opacity-60"
+					className="inline-flex items-center gap-2 rounded-lg border border-gray-200/80 bg-card px-3 py-2 text-sm font-medium text-gray-700 shadow-sm transition-colors hover:bg-gray-50 disabled:opacity-60"
 				>
 					<RefreshCw className="h-4 w-4" aria-hidden />
 					Refresh
@@ -49,7 +49,7 @@ export default function AnalyticsToolbar({
 					type="button"
 					onClick={() => downloadAnalyticsCsv(data)}
 					disabled={!data}
-					className="inline-flex items-center gap-2 rounded-lg border border-gray-200/80 bg-white px-3 py-2 text-sm font-medium text-gray-700 shadow-sm transition-colors hover:bg-gray-50 disabled:opacity-60"
+					className="inline-flex items-center gap-2 rounded-lg border border-gray-200/80 bg-card px-3 py-2 text-sm font-medium text-gray-700 shadow-sm transition-colors hover:bg-gray-50 disabled:opacity-60"
 				>
 					<Download className="h-4 w-4" aria-hidden />
 					Export CSV

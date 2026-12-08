@@ -6,7 +6,7 @@ export default function AdminDashboardView({ stats, recentPosts, fetchError }) {
 			<h1 className="sr-only">Dashboard</h1>
 			{fetchError && (
 				<div
-					className="mb-6 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800"
+					className="mb-6 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800 dark:text-red-400"
 					role="alert"
 				>
 					{fetchError}
@@ -17,9 +17,9 @@ export default function AdminDashboardView({ stats, recentPosts, fetchError }) {
 			</div>
 
 			<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
-				<div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-6">
+				<div className="bg-card rounded-2xl border border-gray-200/80 shadow-sm p-6">
 					<div className="flex items-center justify-between">
-						<div className="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
+						<div className="w-10 h-10 rounded-lg bg-primary/10 text-primary dark:text-secondary flex items-center justify-center">
 							<svg
 								aria-hidden="true"
 								className="w-5 h-5"
@@ -42,7 +42,7 @@ export default function AdminDashboardView({ stats, recentPosts, fetchError }) {
 					<p className="mt-1 text-sm text-gray-500">Total Posts</p>
 				</div>
 
-				<div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-6">
+				<div className="bg-card rounded-2xl border border-gray-200/80 shadow-sm p-6">
 					<div className="flex items-center justify-between">
 						<div className="w-10 h-10 rounded-lg bg-accent-100 text-accent flex items-center justify-center">
 							<svg
@@ -67,9 +67,9 @@ export default function AdminDashboardView({ stats, recentPosts, fetchError }) {
 					<p className="mt-1 text-sm text-gray-500">Published</p>
 				</div>
 
-				<div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-6">
+				<div className="bg-card rounded-2xl border border-gray-200/80 shadow-sm p-6">
 					<div className="flex items-center justify-between">
-						<div className="w-10 h-10 rounded-lg bg-yellow-100 text-yellow-600 flex items-center justify-center">
+						<div className="w-10 h-10 rounded-lg bg-yellow-100 text-yellow-600 dark:text-yellow-400 flex items-center justify-center">
 							<svg
 								aria-hidden="true"
 								className="w-5 h-5"
@@ -93,7 +93,7 @@ export default function AdminDashboardView({ stats, recentPosts, fetchError }) {
 				</div>
 			</div>
 
-			<div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-6 mb-6">
+			<div className="bg-card rounded-2xl border border-gray-200/80 shadow-sm p-6 mb-6">
 				<h2 className="text-sm font-semibold text-gray-900 mb-4">
 					Quick Actions
 				</h2>
@@ -141,12 +141,12 @@ export default function AdminDashboardView({ stats, recentPosts, fetchError }) {
 				</div>
 			</div>
 
-			<div className="bg-white rounded-2xl border border-gray-200/80 shadow-sm p-6">
+			<div className="bg-card rounded-2xl border border-gray-200/80 shadow-sm p-6">
 				<div className="flex items-center justify-between mb-4">
 					<h2 className="text-sm font-semibold text-gray-900">Recent Posts</h2>
 					<Link
 						href="/admin/blog"
-						className="text-primary hover:text-primary-dark text-sm font-medium"
+						className="text-primary dark:text-secondary hover:text-primary-dark dark:hover:text-secondary-light text-sm font-medium"
 					>
 						View all →
 					</Link>
@@ -157,7 +157,7 @@ export default function AdminDashboardView({ stats, recentPosts, fetchError }) {
 						<p>No blog posts yet.</p>
 						<Link
 							href="/admin/blog/new"
-							className="text-primary hover:text-primary-dark"
+							className="text-primary dark:text-secondary hover:text-primary-dark dark:hover:text-secondary-light"
 						>
 							Create your first post
 						</Link>
@@ -180,15 +180,15 @@ export default function AdminDashboardView({ stats, recentPosts, fetchError }) {
 									<span
 										className={`px-2 py-1 text-xs font-medium rounded-full ${
 											post.status === "published"
-												? "bg-success-100 text-success-800"
-												: "bg-yellow-100 text-yellow-800"
+												? "bg-success-100 text-success-800 dark:text-success-400"
+												: "bg-yellow-100 text-yellow-800 dark:text-yellow-400"
 										}`}
 									>
 										{post.status}
 									</span>
 									<Link
 										href={`/admin/blog/${post.id}/edit`}
-										className="text-primary hover:text-primary-dark text-sm font-medium"
+										className="text-primary dark:text-secondary hover:text-primary-dark dark:hover:text-secondary-light text-sm font-medium"
 									>
 										Edit
 									</Link>

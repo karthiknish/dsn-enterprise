@@ -31,7 +31,7 @@ export default function AnalyticsLeadsPanel({ leads, days }) {
 			: null;
 
 	return (
-		<section className="rounded-2xl border border-gray-200/80 bg-white p-6 shadow-sm">
+		<section className="rounded-2xl border border-gray-200/80 bg-card p-6 shadow-sm">
 			<div className="mb-5 flex items-start justify-between gap-4">
 				<div>
 					<h2 className="text-lg font-semibold text-gray-900">Leads</h2>
@@ -46,7 +46,7 @@ export default function AnalyticsLeadsPanel({ leads, days }) {
 			</div>
 
 			{!firestore && (
-				<p className="rounded-xl border border-yellow-100 bg-yellow-50 p-3 text-sm text-yellow-800">
+				<p className="rounded-xl border border-yellow-100 bg-yellow-50 p-3 text-sm text-yellow-800 dark:text-yellow-400">
 					Firestore lead counts are unavailable, so only the GA4 figure is
 					shown. The enquiry total is the one to trust when they disagree.
 				</p>
@@ -163,7 +163,7 @@ function LeadStat({
 							change > 0
 								? "text-success"
 								: change < 0
-									? "text-red-600"
+									? "text-red-600 dark:text-red-400"
 									: "text-gray-500"
 						}
 					>

@@ -7,7 +7,7 @@ function MenuAction({ label, onClick, iconPath, destructive = false }) {
 			onClick={onClick}
 			className={`w-full px-3 py-2 text-left text-sm flex items-center gap-2 ${
 				destructive
-					? "text-red-600 hover:bg-red-50"
+					? "text-red-600 dark:text-red-400 hover:bg-red-50"
 					: "text-gray-700 hover:bg-gray-100"
 			}`}
 		>
@@ -48,7 +48,7 @@ export default function TableButtonDropdown({
 	return (
 		<div
 			ref={dropdownRef}
-			className="fixed floating-panel bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-99999 min-w-45"
+			className="fixed floating-panel bg-card border border-gray-200 rounded-lg shadow-lg py-1 z-99999 min-w-45"
 			style={{
 				"--float-y": `${position.top}px`,
 				"--float-x": `${position.left}px`,

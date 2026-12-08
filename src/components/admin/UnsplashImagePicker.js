@@ -123,8 +123,8 @@ export default function UnsplashImagePicker({ onSelect, onClose }) {
 					aria-label="Close image picker"
 				/>
 
-				<div className="relative bg-white rounded-xl shadow-xl max-w-4xl w-full max-h-[90vh] overflow-hidden">
-					<div className="sticky top-0 z-10 bg-white border-b border-gray-200 px-6 py-4">
+				<div className="relative bg-card rounded-xl shadow-xl max-w-4xl w-full max-h-[90vh] overflow-hidden">
+					<div className="sticky top-0 z-10 bg-card border-b border-gray-200 px-6 py-4">
 						<div className="flex items-center justify-between mb-4">
 							<h2 className="text-xl font-semibold text-gray-900">
 								Select Image from Unsplash
@@ -185,7 +185,7 @@ export default function UnsplashImagePicker({ onSelect, onClose }) {
 
 					<div className="p-6 overflow-y-auto max-h-[calc(90vh-180px)]">
 						{state.error && (
-							<div className="bg-red-50 border border-red-200 text-red-600 px-4 py-3 rounded-lg mb-4">
+							<div className="bg-red-50 border border-red-200 text-red-600 dark:text-red-400 px-4 py-3 rounded-lg mb-4">
 								{state.error}
 							</div>
 						)}
@@ -266,7 +266,7 @@ export default function UnsplashImagePicker({ onSelect, onClose }) {
 								href="https://unsplash.com"
 								target="_blank"
 								rel="noopener noreferrer"
-								className="text-primary hover:underline"
+								className="text-primary dark:text-secondary hover:underline"
 							>
 								Unsplash
 							</a>

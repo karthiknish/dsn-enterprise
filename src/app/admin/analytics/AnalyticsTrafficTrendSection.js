@@ -34,7 +34,7 @@ export default function AnalyticsTrafficTrendSection({ trends }) {
 	}, [trends]);
 
 	return (
-		<div className="rounded-2xl border border-gray-200/80 bg-white p-6 shadow-sm">
+		<div className="rounded-2xl border border-gray-200/80 bg-card p-6 shadow-sm">
 			<div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
 				<div>
 					<h2 className="text-base font-semibold text-gray-900">

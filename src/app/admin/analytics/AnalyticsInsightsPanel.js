@@ -117,17 +117,17 @@ function buildInsights(data) {
 
 const TONES = {
 	good: "bg-success-50 text-success border-success-100",
-	bad: "bg-red-50 text-red-600 border-red-100",
-	neutral: "bg-accent-50 text-accent-700 border-accent-100",
+	bad: "bg-red-50 text-red-600 dark:text-red-400 border-red-100",
+	neutral: "bg-accent-50 text-accent-700 dark:text-accent-400 border-accent-100",
 };
 
 export default function AnalyticsInsightsPanel({ data }) {
 	const insights = buildInsights(data);
 
 	return (
-		<div className="rounded-2xl border border-gray-200/80 bg-white shadow-sm">
+		<div className="rounded-2xl border border-gray-200/80 bg-card shadow-sm">
 			<div className="flex items-center gap-3 border-b border-gray-200/80 px-6 py-4">
-				<span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-50 text-accent-700">
+				<span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-50 text-accent-700 dark:text-accent-400">
 					<Lightbulb className="h-4 w-4" aria-hidden />
 				</span>
 				<div>

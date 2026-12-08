@@ -90,7 +90,7 @@ export default function TiptapEditor({
 			<section
 				key={editorKey}
 				aria-label="Rich text editor"
-				className={`border border-gray-300 rounded-lg bg-white overflow-visible relative transition-colors ${
+				className={`border border-gray-300 rounded-lg bg-card overflow-visible relative transition-colors ${
 					ui.isDragging ? "border-accent ring-2 ring-accent-200" : ""
 				}`}
 				onDragEnter={(e) => {
@@ -141,7 +141,7 @@ export default function TiptapEditor({
 								d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
 							/>
 						</svg>
-						<p className="text-accent-700 font-semibold text-lg">
+						<p className="text-accent-700 dark:text-accent-400 font-semibold text-lg">
 							Drop images here
 						</p>
 						<p className="text-accent text-sm mt-1">

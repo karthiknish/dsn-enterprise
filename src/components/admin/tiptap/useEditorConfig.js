@@ -99,7 +99,7 @@ export function createExtensions(placeholder) {
 			link: {
 				openOnClick: false,
 				HTMLAttributes: {
-					class: "text-primary hover:text-primary-dark underline",
+					class: "text-primary dark:text-secondary hover:text-primary-dark dark:hover:text-secondary-light underline",
 				},
 			},
 		}),

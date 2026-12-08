@@ -32,6 +32,95 @@ html {
 	color-scheme: light;
 }
 
+/* ── Admin dark theme ──────────────────────────────────────────────────────
+   Admin only. AdminThemeScript / useAdminTheme set data-admin-theme on <html>
+   while an admin route is mounted and remove it on the way out, so the public
+   site never sees these values. Setting it on <html> rather than a wrapper is
+   what lets portalled popovers, dialogs and tooltips pick the theme up too.
+
+   Most of the flip is done by re-pointing the tokens the utilities already
+   read: the gray scale inverts, the 50–200 tints of each hue become dark
+   tints, and the semantic surfaces follow. The 400–900 steps are left alone
+   because they double as button fills under text-white; text that uses them
+   carries an explicit `dark:` variant instead. Neutrals keep the brand's sage
+   cast rather than going to a flat blue-grey. */
+@custom-variant dark (&:where([data-admin-theme="dark"], [data-admin-theme="dark"] *));
+
+html[data-admin-theme="dark"] {
+	color-scheme: dark;
+
+	--color-gray-50: #141a17;
+	--color-gray-100: #1d2420;
+	--color-gray-200: #29312d;
+	--color-gray-300: #38423d;
+	--color-gray-400: #6f7d76;
+	--color-gray-500: #97a49d;
+	--color-gray-600: #b2bdb7;
+	--color-gray-700: #ccd5d0;
+	--color-gray-800: #dfe6e2;
+	--color-gray-900: #eef3f0;
+
+	--color-background: #0f1412;
+	--color-foreground: #eef3f0;
+	--color-card: #1a201d;
+	--color-card-foreground: var(--color-gray-900);
+	--color-popover: #1f2622;
+	--color-popover-foreground: var(--color-gray-900);
+	--color-muted: var(--color-gray-100);
+	--color-border: #2c3530;
+	--color-admin-bg: #0f1412;
+	--color-admin-border: #2c3530;
+	--color-surface-subtle: #141a17;
+	--color-surface-muted: #1d2420;
+	--color-surface-warm: #232c27;
+
+	--color-text-main: var(--color-gray-900);
+	--color-text-heading: var(--color-gray-800);
+	--color-text-body: var(--color-gray-700);
+	--color-text-secondary: var(--color-gray-600);
+	--color-text-muted: var(--color-gray-500);
+	--color-text-placeholder: var(--color-gray-400);
+	--color-text-on-light: var(--color-gray-900);
+
+	--color-accent-50: #13261a;
+	--color-accent-100: #17321f;
+	--color-accent-200: #1d4429;
+	--color-success-50: #13261a;
+	--color-success-100: #17321f;
+	--color-success-200: #1d4429;
+	--color-error-50: #2a1414;
+	--color-error-100: #3a1a1a;
+	--color-error-200: #4d2121;
+	--color-warning-50: #2a2310;
+	--color-warning-100: #3a3014;
+	--color-ai-50: #221630;
+	--color-ai-100: #2d1c40;
+	--color-ai-200: #3b2554;
+
+	--color-chart-grid: var(--color-gray-200);
+	--color-editor-selected-cell: #2f6b42;
+}
+
+/* Text selection and scrollbars belong to the theme too. */
+html[data-admin-theme="dark"] ::selection {
+	background: #2f6b42;
+	color: #ffffff;
+}
+
+html[data-admin-theme="dark"] * {
+	scrollbar-color: var(--color-gray-300) transparent;
+	/* Focus rings use ring-offset-2, whose offset colour defaults to white. */
+	--tw-ring-offset-color: var(--color-card);
+}
+
+/* The code block is the one prose surface that is dark in light mode; the
+   inverted grays would turn it pale, so it keeps its own values. */
+html[data-admin-theme="dark"] .prose pre {
+	background-color: #0b0f0d;
+	color: var(--color-gray-800);
+	border: 1px solid var(--color-border);
+}
+
 body {
 	background: var(--color-background);
 	color: var(--color-foreground);

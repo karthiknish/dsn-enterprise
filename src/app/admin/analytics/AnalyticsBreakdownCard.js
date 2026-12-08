@@ -25,11 +25,11 @@ export default function AnalyticsBreakdownCard({
 	const formatSecondary = secondaryFormat === "rate" ? formatRate : formatCount;
 
 	return (
-		<div className="rounded-2xl border border-gray-200/80 bg-white shadow-sm">
+		<div className="rounded-2xl border border-gray-200/80 bg-card shadow-sm">
 			<div className="flex items-center justify-between border-b border-gray-200/80 px-6 py-4">
 				<div className="flex items-center gap-3">
 					{Icon && (
-						<span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-50 text-accent-700">
+						<span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-50 text-accent-700 dark:text-accent-400">
 							<Icon className="h-4 w-4" aria-hidden />
 						</span>
 					)}

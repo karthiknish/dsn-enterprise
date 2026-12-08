@@ -29,7 +29,7 @@ const PRIMARY = [
 		key: "activeUsers",
 		name: "Active Users",
 		icon: Users,
-		tone: "bg-accent-50 text-accent-700",
+		tone: "bg-accent-50 text-accent-700 dark:text-accent-400",
 		format: formatCount,
 		goodWhenUp: true,
 	},
@@ -37,7 +37,7 @@ const PRIMARY = [
 		key: "sessions",
 		name: "Sessions",
 		icon: MousePointerClick,
-		tone: "bg-accent-100 text-accent-800",
+		tone: "bg-accent-100 text-accent-800 dark:text-accent-400",
 		format: formatCount,
 		goodWhenUp: true,
 	},
@@ -45,7 +45,7 @@ const PRIMARY = [
 		key: "screenPageViews",
 		name: "Page Views",
 		icon: Eye,
-		tone: "bg-secondary-light text-primary",
+		tone: "bg-secondary-light text-primary dark:text-secondary",
 		format: formatCount,
 		goodWhenUp: true,
 	},
@@ -53,7 +53,7 @@ const PRIMARY = [
 		key: "bounceRate",
 		name: "Bounce Rate",
 		icon: TrendingDown,
-		tone: "bg-yellow-50 text-yellow-700",
+		tone: "bg-yellow-50 text-yellow-700 dark:text-yellow-400",
 		format: formatRate,
 		goodWhenUp: false,
 	},
@@ -109,7 +109,7 @@ function DeltaBadge({ change, goodWhenUp, comparisonLabel }) {
 		? "bg-gray-100 text-gray-600"
 		: positive
 			? "bg-success-50 text-success"
-			: "bg-red-50 text-red-600";
+			: "bg-red-50 text-red-600 dark:text-red-400";
 
 	return (
 		<span className="flex items-center gap-1.5 text-xs">
@@ -137,7 +137,7 @@ export default function AnalyticsMetricCards({ metrics, days }) {
 					return (
 						<div
 							key={card.key}
-							className="rounded-2xl border border-gray-200/80 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
+							className="rounded-2xl border border-gray-200/80 bg-card p-6 shadow-sm transition-shadow hover:shadow-md"
 						>
 							<div className="mb-4 flex items-center justify-between">
 								<span
@@ -173,7 +173,7 @@ export default function AnalyticsMetricCards({ metrics, days }) {
 					return (
 						<div
 							key={card.key}
-							className="rounded-xl border border-gray-200/80 bg-white px-4 py-3 shadow-sm"
+							className="rounded-xl border border-gray-200/80 bg-card px-4 py-3 shadow-sm"
 						>
 							<div className="flex items-center gap-2 text-gray-500">
 								<Icon className="h-3.5 w-3.5" aria-hidden />

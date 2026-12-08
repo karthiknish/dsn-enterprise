@@ -23,7 +23,7 @@ export default function ContactDetailPanel({
 
 	if (!contact) {
 		return (
-			<div className="bg-white rounded-2xl border border-gray-200/80 p-6 text-center text-gray-500">
+			<div className="bg-card rounded-2xl border border-gray-200/80 p-6 text-center text-gray-500">
 				<svg
 					aria-hidden="true"
 					className="w-12 h-12 mx-auto text-gray-400 mb-3"
@@ -50,7 +50,7 @@ export default function ContactDetailPanel({
 	}
 
 	return (
-		<div className="bg-white rounded-2xl border border-gray-200/80 p-6 lg:sticky lg:top-24">
+		<div className="bg-card rounded-2xl border border-gray-200/80 p-6 lg:sticky lg:top-24">
 			<div className="flex items-center justify-between mb-5 pb-4 border-b border-gray-100">
 				<h3 className="text-lg font-semibold text-gray-900">Contact Details</h3>
 				<button
@@ -87,7 +87,7 @@ export default function ContactDetailPanel({
 					<p className="mt-1">
 						<a
 							href={`mailto:${contact.email}`}
-							className="text-sm text-primary hover:text-primary-dark"
+							className="text-sm text-primary dark:text-secondary hover:text-primary-dark dark:hover:text-secondary-light"
 						>
 							{contact.email}
 						</a>
@@ -102,7 +102,7 @@ export default function ContactDetailPanel({
 						<p className="mt-1">
 							<a
 								href={`tel:${contact.phone}`}
-								className="text-sm text-primary hover:text-primary-dark"
+								className="text-sm text-primary dark:text-secondary hover:text-primary-dark dark:hover:text-secondary-light"
 							>
 								{contact.phone}
 							</a>
@@ -233,7 +233,7 @@ export default function ContactDetailPanel({
 						<button
 							type="button"
 							onClick={() => onDelete(contact.id)}
-							className="px-4 py-2 text-sm font-medium border border-red-300 text-red-600 rounded-lg hover:bg-red-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500"
+							className="px-4 py-2 text-sm font-medium border border-red-300 dark:border-red-800 text-red-600 dark:text-red-400 rounded-lg hover:bg-red-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500"
 							aria-label="Delete submission"
 						>
 							Delete

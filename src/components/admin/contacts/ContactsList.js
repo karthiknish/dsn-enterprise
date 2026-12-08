@@ -9,7 +9,7 @@ export default function ContactsList({
 }) {
 	if (contacts.length === 0) {
 		return (
-			<div className="bg-white rounded-2xl border border-gray-200/80 p-12 text-center">
+			<div className="bg-card rounded-2xl border border-gray-200/80 p-12 text-center">
 				<svg
 					aria-hidden="true"
 					className="w-16 h-16 mx-auto text-gray-400 mb-4"
@@ -35,7 +35,7 @@ export default function ContactsList({
 	}
 
 	return (
-		<div className="bg-white rounded-2xl border border-gray-200/80 overflow-hidden">
+		<div className="bg-card rounded-2xl border border-gray-200/80 overflow-hidden">
 			<div className="px-4 py-3 bg-gray-50 border-b border-gray-100">
 				<span className="text-xs uppercase tracking-wide text-gray-500 font-medium">
 					{contacts.length} {contacts.length === 1 ? "submission" : "submissions"}

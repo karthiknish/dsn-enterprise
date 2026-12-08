@@ -4,9 +4,9 @@ import { useMemo, useState } from "react";
 import { formatNumber } from "./seo-constants";
 
 const COMPETITION_STYLES = {
-	LOW: "bg-success-100 text-success-800",
-	MEDIUM: "bg-yellow-100 text-yellow-800",
-	HIGH: "bg-red-100 text-red-800",
+	LOW: "bg-success-100 text-success-800 dark:text-success-400",
+	MEDIUM: "bg-yellow-100 text-yellow-800 dark:text-yellow-400",
+	HIGH: "bg-red-100 text-red-800 dark:text-red-400",
 };
 
 /** Keyword ideas around a seed, sorted by volume with a client-side filter. */
@@ -39,7 +39,7 @@ export default function SeoKeywordResults({ data }) {
 				/>
 			</div>
 
-			<div className="bg-white rounded-xl border border-gray-200 overflow-hidden">
+			<div className="bg-card rounded-xl border border-gray-200 overflow-hidden">
 				<div className="px-5 py-3 border-b border-gray-100 flex flex-wrap items-center justify-between gap-3">
 					<h2 className="font-semibold text-gray-900">
 						Ideas for “{data.seed}”
@@ -140,7 +140,7 @@ export default function SeoKeywordResults({ data }) {
 
 function Stat({ label, value }) {
 	return (
-		<div className="bg-white rounded-xl border border-gray-200 p-4">
+		<div className="bg-card rounded-xl border border-gray-200 p-4">
 			<p className="text-xs uppercase tracking-wide text-gray-500">{label}</p>
 			<p className="mt-1 text-xl font-bold text-gray-900">{value}</p>
 		</div>

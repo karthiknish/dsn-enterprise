@@ -45,10 +45,10 @@ export default function BlogAiStudio({ postContext, onApplyDraft }) {
 	const empty = state.timeline.length === 0;
 
 	return (
-		<div className="bg-white border border-gray-200 rounded-xl overflow-hidden mb-6">
+		<div className="bg-card border border-gray-200 rounded-xl overflow-hidden mb-6">
 			<div className="flex items-center justify-between px-5 py-3 border-b border-gray-100 bg-gray-50">
 				<h3 className="text-sm font-semibold text-gray-900 flex items-center gap-2">
-					<FaMagic className="text-purple-600" />
+					<FaMagic className="text-purple-600 dark:text-purple-300" />
 					Blog studio
 					<span className="font-normal text-xs text-gray-500">
 						Exa research + DeepSeek + anti-slop check
@@ -111,7 +111,7 @@ export default function BlogAiStudio({ postContext, onApplyDraft }) {
 				)}
 
 				{state.error && (
-					<div className="text-xs text-red-700 bg-red-50 border border-red-200 rounded-lg px-3 py-2">
+					<div className="text-xs text-red-700 dark:text-red-400 bg-red-50 border border-red-200 rounded-lg px-3 py-2">
 						{state.error}
 					</div>
 				)}

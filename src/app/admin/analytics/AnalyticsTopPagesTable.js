@@ -11,7 +11,7 @@ import { formatCount, formatDuration } from "@/lib/analytics-format";
 
 export default function AnalyticsTopPagesTable({ topPages = [] }) {
 	return (
-		<div className="overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-sm">
+		<div className="overflow-hidden rounded-2xl border border-gray-200/80 bg-card shadow-sm">
 			<div className="flex items-center justify-between border-b border-gray-200/80 px-6 py-4">
 				<div>
 					<h2 className="text-base font-semibold text-gray-900">
@@ -56,7 +56,7 @@ export default function AnalyticsTopPagesTable({ topPages = [] }) {
 											target="_blank"
 											rel="noopener noreferrer"
 											title={row.path}
-											className="flex items-center gap-1.5 truncate text-sm font-medium text-gray-900 hover:text-accent-700"
+											className="flex items-center gap-1.5 truncate text-sm font-medium text-gray-900 hover:text-accent-700 dark:hover:text-accent-400"
 										>
 											<span className="truncate">{row.path}</span>
 											<ExternalLink

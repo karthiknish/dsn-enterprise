@@ -23,14 +23,14 @@ export default function AIBlogGenerator({
 		<div className="bg-secondary-light border border-primary rounded-lg p-6 mb-6">
 			<div className="flex items-center justify-between mb-4">
 				<h3 className="text-lg font-semibold text-gray-900 flex items-center">
-					<FaMagic className="mr-2 text-purple-600" />
+					<FaMagic className="mr-2 text-purple-600 dark:text-purple-300" />
 					AI Blog Generator
 				</h3>
 				<button
 					type="button"
 					onClick={loadBlogIdeas}
 					disabled={state.isLoadingIdeas}
-					className="text-sm text-purple-600 hover:text-purple-800 flex items-center"
+					className="text-sm text-purple-600 dark:text-purple-300 hover:text-purple-800 flex items-center"
 				>
 					{state.isLoadingIdeas ? (
 						<FaSpinner className="animate-spin mr-1" />
@@ -42,7 +42,7 @@ export default function AIBlogGenerator({
 			</div>
 
 			{state.error && (
-				<div className="bg-red-100 border border-red-300 text-red-700 px-4 py-2 rounded mb-4 text-sm">
+				<div className="bg-red-100 border border-red-300 dark:border-red-800 text-red-700 dark:text-red-400 px-4 py-2 rounded mb-4 text-sm">
 					{state.error}
 				</div>
 			)}
