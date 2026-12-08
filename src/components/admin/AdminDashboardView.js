@@ -19,7 +19,7 @@ export default function AdminDashboardView({ stats, recentPosts, fetchError }) {
 			<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
 				<div className="bg-card rounded-2xl border border-gray-200/80 shadow-sm p-6">
 					<div className="flex items-center justify-between">
-						<div className="w-10 h-10 rounded-lg bg-primary/10 text-primary dark:text-secondary flex items-center justify-center">
+						<div className="w-10 h-10 rounded-lg bg-primary/10 text-primary dark:bg-secondary/15 dark:text-secondary flex items-center justify-center">
 							<svg
 								aria-hidden="true"
 								className="w-5 h-5"

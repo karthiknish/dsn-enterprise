@@ -50,7 +50,7 @@ export default function ContactsList({
 							type="button"
 							className={`block p-4 cursor-pointer transition-colors text-left w-full border-b border-gray-100 last:border-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset ${
 								isSelected
-									? "bg-primary/5 border-l-2 border-l-primary"
+									? "bg-primary/5 border-l-2 border-l-primary dark:bg-secondary/10 dark:border-l-secondary"
 									: "hover:bg-gray-50 border-l-2 border-l-transparent"
 							}`}
 							onClick={() => onSelect(contact)}

@@ -247,9 +247,6 @@
 	/* Rich text editor, table cell selection highlight (TipTap) */
 	--color-editor-selected-cell: var(--color-accent-200);
 
-	/* Emerald slot. Deliberately NOT a @theme colour: v3 did not expose it, so
-	   `emerald-*` utilities resolve to Tailwind's own scale. */
-	--color-success-500: var(--color-success-500);
 
 	/* Charts (SVG attributes; not all have Tailwind classes) */
 	--color-chart-line-users: var(--color-accent-500);

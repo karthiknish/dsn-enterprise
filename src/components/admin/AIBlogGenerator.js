@@ -20,7 +20,7 @@ export default function AIBlogGenerator({
 	} = useAIBlogGenerator({ onContentGenerated, onMetadataGenerated });
 
 	return (
-		<div className="bg-secondary-light border border-primary rounded-lg p-6 mb-6">
+		<div className="bg-secondary-light border border-primary rounded-lg p-6 mb-6 dark:bg-secondary/10 dark:border-secondary/30">
 			<div className="flex items-center justify-between mb-4">
 				<h3 className="text-lg font-semibold text-gray-900 flex items-center">
 					<FaMagic className="mr-2 text-purple-600 dark:text-purple-300" />

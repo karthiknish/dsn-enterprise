@@ -45,7 +45,7 @@ const PRIMARY = [
 		key: "screenPageViews",
 		name: "Page Views",
 		icon: Eye,
-		tone: "bg-secondary-light text-primary dark:text-secondary",
+		tone: "bg-secondary-light text-primary dark:bg-secondary/15 dark:text-secondary",
 		format: formatCount,
 		goodWhenUp: true,
 	},
